@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+body {
+	background-image: url('$lib/assets/bg.png');
+	background-color: #f5f3ef;
+	font-family: 'Patrick Hand', sans-serif;
+}

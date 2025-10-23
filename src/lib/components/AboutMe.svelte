@@ -1,0 +1,16 @@
+<section
+	id="about"
+	class="relative mx-auto max-w-lg -rotate-2 transform rounded-md bg-[#fffef7] p-8 shadow-lg"
+>
+	<div class="absolute -top-5 left-1/2 -translate-x-1/2 -rotate-12 transform text-5xl">📎</div>
+
+	<h2 class="mb-4 text-center text-4xl font-bold text-gray-800">About Me</h2>
+	<p class="text-xl leading-relaxed text-gray-700">
+		I’m Anurag Saud, a full-stack developer based in India, currently pursuing my passion for coding
+		and building clean, optimized, and scalable web applications. With hands-on experience in modern
+		frameworks. I enjoy turning ideas into functional, user- centric digital experiences. My
+		strengths lie in crafting responsive frontends, integrating seamless backends, and writing
+		maintainable code. I thrive in collaborative environments, continuously learning new
+		technologies, and shipping products that solve real-world problems.
+	</p>
+</section>
