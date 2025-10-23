@@ -7,10 +7,10 @@
 	import Footer from '$lib/components/Footer.svelte';
 </script>
 
-<main class="container mx-auto max-w-7xl p-4">
+<main class="container mx-auto max-w-7xl px-2 sm:px-4 md:px-8">
 	<Header />
 
-	<div class="my-20 flex justify-center">
+	<div class="my-10 flex justify-center sm:my-16 md:my-20">
 		<AboutMe />
 	</div>
 

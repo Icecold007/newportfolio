@@ -85,19 +85,20 @@
 	.contact-section-scrapbook {
 		background-color: #f3e9d2;
 		background-image: url('data:image/svg+xml,%3Csvg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cg fill="%23c7bba4" fill-opacity="0.1"%3E%3Cpath d="M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');
-		padding: 6rem 1.5rem;
+		padding: 3rem 0.5rem;
 		overflow: hidden;
 	}
 
 	.container {
 		max-width: 42rem;
 		margin: 0 auto;
+		padding: 0 0.5rem;
 	}
 
 	.note-paper {
 		position: relative;
 		background-color: #fff;
-		padding: 3rem 2.5rem 2.5rem;
+		padding: 1.5rem 1rem 1rem;
 		border-radius: 4px;
 		box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.15);
 		transform: rotate(-1.5deg);
@@ -202,5 +203,16 @@
 		bottom: -20px;
 		left: 20%;
 		transform: rotate(-5deg);
+	}
+	@media (min-width: 640px) {
+		.contact-section-scrapbook {
+			padding: 6rem 1.5rem;
+		}
+		.container {
+			padding: 0;
+		}
+		.note-paper {
+			padding: 3rem 2.5rem 2.5rem;
+		}
 	}
 </style>

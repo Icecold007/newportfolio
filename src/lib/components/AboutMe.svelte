@@ -5,7 +5,7 @@
 <div class="bg"></div>
 <section
 	id="about"
-	class="relative mx-auto max-w-lg -rotate-2 transform rounded-md bg-[#fffef7] p-8 shadow-lg"
+	class="relative mx-auto w-full max-w-md -rotate-2 transform rounded-md bg-[#fffef7] p-4 shadow-lg sm:max-w-lg sm:p-8"
 >
 	<div class="absolute -top-5 left-1/2 -translate-x-1/2 -rotate-12 transform text-5xl">📎</div>
 

@@ -90,14 +90,14 @@
 	}
 
 	.skills-grid {
-		margin-top: 5rem;
+		margin-top: 3rem;
 		display: grid;
-		grid-template-columns: repeat(5, 140px);
-		grid-auto-rows: 81px;
+		grid-template-columns: repeat(2, 120px);
+		grid-auto-rows: 70px;
 		justify-content: center;
 		justify-items: center;
-		gap: 24px 15px;
-		max-width: 800px;
+		gap: 18px 10px;
+		max-width: 100%;
 		margin-left: auto;
 		margin-right: auto;
 	}
@@ -108,8 +108,8 @@
 		justify-content: center;
 		background-color: #f8f6f0;
 
-		width: 140px;
-		height: 162px;
+		width: 110px;
+		height: 130px;
 
 		clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
 
@@ -119,14 +119,21 @@
 	.skill-card-neo:hover {
 		transform: scale(1.08) translateY(-5px);
 		cursor: pointer;
-
 		filter: drop-shadow(0px 10px 15px rgba(0, 0, 0, 0.1));
 	}
 
 	.skill-icon {
-		width: 45%;
-		height: 45%;
+		width: 50%;
+		height: 50%;
 		object-fit: contain;
+	}
+
+	@media (min-width: 500px) {
+		.skills-grid {
+			grid-template-columns: repeat(3, 120px);
+			grid-auto-rows: 70px;
+			gap: 20px 12px;
+		}
 	}
 
 	@media (min-width: 768px) {
@@ -136,9 +143,23 @@
 		}
 
 		.skills-grid {
+			grid-template-columns: repeat(4, 140px);
+			grid-auto-rows: 81px;
+			gap: 24px 15px;
+		}
+
+		.skill-card-neo {
+			width: 140px;
+			height: 162px;
+		}
+	}
+
+	@media (min-width: 1024px) {
+		.skills-grid {
 			grid-template-columns: repeat(5, 160px);
 			grid-auto-rows: 92px;
 			gap: 32px 20px;
+			max-width: 800px;
 		}
 
 		.skill-card-neo {

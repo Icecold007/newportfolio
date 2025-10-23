@@ -48,9 +48,11 @@
 	];
 </script>
 
-<section id="projects" class="py-16">
-	<h2 class="mb-12 text-center text-5xl font-bold text-gray-800">Projects</h2>
-	<div class="grid grid-cols-1 place-items-center gap-12 p-4 md:grid-cols-2 lg:grid-cols-3">
+<section id="projects" class="py-10 sm:py-16">
+	<h2 class="mb-8 text-center text-3xl font-bold text-gray-800 sm:mb-12 sm:text-5xl">Projects</h2>
+	<div
+		class="grid grid-cols-1 place-items-center gap-8 p-2 sm:grid-cols-2 sm:gap-12 sm:p-4 lg:grid-cols-3"
+	>
 		{#each projects as project}
 			<ProductCard
 				title={project.title}
