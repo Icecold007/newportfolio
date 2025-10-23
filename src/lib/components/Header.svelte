@@ -8,7 +8,7 @@
 			<div class="-rotate-6 transform rounded-sm bg-white p-3 pb-8 shadow-lg">
 				<img src={profileImage} alt="Your Name" class="h-24 w-24 object-cover" />
 			</div>
-			<h1 class="text-6xl text-gray-800">Anurag Saud</h1>
+			<h1 class="text-6xl text-gray-800 underline">Anurag Saud</h1>
 		</div>
 
 		<div class="relative rotate-3 transform rounded-sm bg-[#c7b299] p-4 shadow-md">

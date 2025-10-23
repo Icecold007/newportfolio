@@ -1,3 +1,8 @@
+<script>
+	import { onMount } from 'svelte';
+</script>
+
+<div class="bg"></div>
 <section
 	id="about"
 	class="relative mx-auto max-w-lg -rotate-2 transform rounded-md bg-[#fffef7] p-8 shadow-lg"
@@ -14,3 +19,17 @@
 		technologies, and shipping products that solve real-world problems.
 	</p>
 </section>
+
+<style>
+	.bg {
+		background-image: url('$lib/assets/bg1.png');
+		background-size: cover;
+		background-repeat: no-repeat;
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		z-index: -1;
+	}
+</style>

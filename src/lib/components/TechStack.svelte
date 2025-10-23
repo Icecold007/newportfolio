@@ -1,20 +1,38 @@
 <script>
-	const mainSkills = [
-		{ name: 'HTML', color: 'hsl(19, 98%, 65%)' },
-		{ name: 'CSS', color: 'hsl(211, 98%, 65%)' },
-		{ name: 'JavaScript', color: 'hsl(53, 98%, 60%)' },
-		{ name: 'TypeScript', color: 'hsl(210, 80%, 65%)' },
-		{ name: 'Tailwind', color: 'hsl(190, 80%, 60%)' },
-		{ name: 'Svelte', color: 'hsl(14, 100%, 60%)' },
-		{ name: 'React', color: 'hsl(183, 98%, 63%)' },
-		{ name: 'Next.js', color: 'hsl(0, 0%, 40%)' },
-		{ name: 'PostgreSQL', color: 'hsl(217, 70%, 65%)' },
-		{ name: 'Fastify', color: 'hsl(0, 0%, 50%)' },
-		{ name: 'Node.js', color: 'hsl(130, 70%, 55%)' },
-		{ name: 'Express', color: 'hsl(120, 70%, 70%)' }
-	];
+	import html from '$lib/assets/html.svg';
+	import css from '$lib/assets/css.svg';
+	import javascript from '$lib/assets/js.svg';
+	import typescript from '$lib/assets/ts.svg';
+	import tailwind from '$lib/assets/tailwind.svg';
+	import svelte from '$lib/assets/sv.svg';
+	import react from '$lib/assets/react.svg';
+	import nextjs from '$lib/assets/next.svg';
+	import postgresql from '$lib/assets/postgresql.svg';
+	import fastify from '$lib/assets/fastify.svg';
+	import nodejs from '$lib/assets/node.svg';
+	import github from '$lib/assets/git.svg';
+	import neovim from '$lib/assets/neovim.svg';
+	import express from '$lib/assets/express.svg';
 
-	const tools = ['Git', 'NEOVIM', 'Windows'];
+	const mainSkills = [
+		{ name: 'HTML', svg: html, gridCol: '5', gridRow: '3 / span 2' },
+		{ name: 'CSS', svg: css, gridCol: '2', gridRow: '2 / span 2' },
+		{ name: 'JavaScript', svg: javascript, gridCol: '3', gridRow: '1 / span 2' },
+		{ name: 'Tailwind', svg: tailwind, gridCol: '4', gridRow: '2 / span 2' },
+
+		{ name: 'React', svg: react, gridCol: '1', gridRow: '3 / span 2' },
+		{ name: 'PostgreSQL', svg: postgresql, gridCol: '2', gridRow: '4 / span 2' },
+		{ name: 'TypeScript', svg: typescript, gridCol: '3', gridRow: '3 / span 2' },
+		{ name: 'Node.js', svg: nodejs, gridCol: '4', gridRow: '4 / span 2' },
+
+		{ name: 'Next.js', svg: nextjs, gridCol: '1', gridRow: '5 / span 2' },
+		{ name: 'NEOVIM', svg: neovim, gridCol: '2', gridRow: '6 / span 2' },
+		{ name: 'Fastify', svg: fastify, gridCol: '3', gridRow: '5 / span 2' },
+		{ name: 'Svelte', svg: svelte, gridCol: '4', gridRow: '6 / span 2' },
+
+		{ name: 'Git', svg: github, gridCol: '3', gridRow: '7 / span 2' },
+		{ name: 'Express', svg: express, gridCol: '5', gridRow: '5 / span 2' }
+	];
 </script>
 
 <section id="skills" class="skills-section">
@@ -25,22 +43,13 @@
 
 		<div class="skills-grid">
 			{#each mainSkills as skill}
-				<div class="skill-card-neo group" style="--skill-color: {skill.color};">
-					<svg class="doodle-underline" viewBox="0 0 100 12" preserveAspectRatio="none">
-						<path d="M2,6 C20,-2 80,-2 98,6" />
-					</svg>
-					<span class="skill-name">{skill.name}</span>
+				<div
+					class="skill-card-neo"
+					style="grid-column: {skill.gridCol}; grid-row: {skill.gridRow};"
+				>
+					<img class="skill-icon" src={skill.svg} alt="{skill.name} Icon" />
 				</div>
 			{/each}
-		</div>
-
-		<div class="tools-section-container">
-			<h3 class="tools-heading">Tools</h3>
-			<div class="tools-grid">
-				{#each tools as tool}
-					<div class="tool-tag">{tool}</div>
-				{/each}
-			</div>
 		</div>
 	</div>
 </section>
@@ -60,17 +69,15 @@
 
 	.container {
 		max-width: 80rem;
-		margin-left: auto;
-		margin-right: auto;
-		padding-left: 1.5rem;
-		padding-right: 1.5rem;
+		margin: auto;
+		padding: 0 1.5rem;
 	}
 
 	.header-container {
 		max-width: 48rem;
-		margin-left: auto;
-		margin-right: auto;
+		margin: auto;
 		text-align: center;
+		margin-bottom: 2rem;
 	}
 
 	.main-heading {
@@ -82,143 +89,61 @@
 		letter-spacing: -0.025em;
 	}
 
-	.sub-heading {
-		margin-top: 1.5rem;
-		font-size: 1.125rem;
-		line-height: 1.75rem;
-		color: #475569;
-	}
-
 	.skills-grid {
 		margin-top: 5rem;
 		display: grid;
-		grid-template-columns: repeat(2, minmax(0, 1fr));
-		gap: 1rem;
-	}
-
-	@media (min-width: 640px) {
-		.skills-grid {
-			grid-template-columns: repeat(3, minmax(0, 1fr));
-		}
-	}
-	@media (min-width: 768px) {
-		.skills-grid {
-			grid-template-columns: repeat(4, minmax(0, 1fr));
-		}
-	}
-	@media (min-width: 1024px) {
-		.skills-grid {
-			gap: 2rem;
-		}
+		grid-template-columns: repeat(5, 140px);
+		grid-auto-rows: 81px;
+		justify-content: center;
+		justify-items: center;
+		gap: 24px 15px;
+		max-width: 800px;
+		margin-left: auto;
+		margin-right: auto;
 	}
 
 	.skill-card-neo {
-		position: relative;
 		display: flex;
-		aspect-ratio: 1 / 1;
-		cursor: pointer;
 		align-items: center;
 		justify-content: center;
-		border-radius: 1.5rem;
-		background-color: #f5f3e6;
-		padding: 1rem;
-		text-align: center;
-		transition: all 0.3s ease;
-		box-shadow:
-			8px 8px 16px #d1d9e6,
-			-8px -8px 16px #f5f3e6;
+		background-color: #f8f6f0;
+
+		width: 140px;
+		height: 162px;
+
+		clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+
+		transition: all 0.3s ease-in-out;
 	}
 
 	.skill-card-neo:hover {
-		box-shadow:
-			inset 8px 8px 16px #d1d9e6,
-			inset -8px -8px 16px #f5f3e6;
+		transform: scale(1.08) translateY(-5px);
+		cursor: pointer;
+
+		filter: drop-shadow(0px 10px 15px rgba(0, 0, 0, 0.1));
 	}
 
-	.skill-name {
-		font-family: 'Nunito', sans-serif;
-		font-size: 1.25rem;
-		font-weight: 900;
-		color: #334155;
-		transition: color 0.3s ease;
+	.skill-icon {
+		width: 45%;
+		height: 45%;
+		object-fit: contain;
 	}
 
-	.skill-card-neo:hover .skill-name {
-		color: var(--skill-color);
-	}
-
-	.doodle-underline {
-		position: absolute;
-		bottom: 1rem;
-		left: 50%;
-		width: 80%;
-		transform: translateX(-50%);
-		stroke-width: 2;
-		opacity: 0;
-		transition: opacity 0.3s ease;
-		stroke: var(--skill-color);
-		fill: none;
-		stroke-linecap: round;
-		stroke-dasharray: 100;
-		stroke-dashoffset: 100;
-	}
-
-	.skill-card-neo:hover .doodle-underline {
-		opacity: 1;
-		animation: draw-line 0.5s ease-out forwards;
-	}
-
-	@keyframes draw-line {
-		to {
-			stroke-dashoffset: 0;
-		}
-	}
-
-	.tools-section-container {
-		margin-top: 6rem;
-		border-top: 1px solid #cbd5e1;
-		padding-top: 4rem;
-	}
-
-	.tools-heading {
-		text-align: center;
-		font-family: 'Nunito', sans-serif;
-		font-size: 1.875rem;
-		font-weight: 700;
-		color: #334155;
-	}
-
-	.tools-grid {
-		margin-top: 2rem;
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-		justify-content: center;
-		gap: 1rem;
-	}
-
-	.tool-tag {
-		border-radius: 9999px;
-		border: 2px dashed #94a3b8;
-		padding: 0.5rem 1.5rem;
-		font-family: 'Nunito', sans-serif;
-		font-weight: 700;
-		color: #475569;
-		transition: all 0.3s ease;
-	}
-
-	.tool-tag:hover {
-		transform: scale(1.05);
-		border-style: solid;
-		border-color: #0ea5e9;
-		background-color: #0ea5e9;
-		color: white;
-	}
-
-	@media (min-width: 640px) {
+	@media (min-width: 768px) {
 		.main-heading {
 			font-size: 3.75rem;
 			line-height: 1;
+		}
+
+		.skills-grid {
+			grid-template-columns: repeat(5, 160px);
+			grid-auto-rows: 92px;
+			gap: 32px 20px;
+		}
+
+		.skill-card-neo {
+			width: 160px;
+			height: 185px;
 		}
 	}
 </style>

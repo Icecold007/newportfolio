@@ -1,6 +1,4 @@
-<!-- src/lib/components/Contact.svelte -->
 <script>
-	// Add your actual social media links here
 	const socialLinks = {
 		email: 'mailto:anuragsaud05@gmail.com',
 		linkedin: 'https://linkedin.com/in/anuragsaud',
