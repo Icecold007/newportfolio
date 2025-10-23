@@ -37,22 +37,22 @@
 			<div class="tape tape-2"></div>
 
 			<div class="header-container">
-				<h2 class="main-heading">Drop Me a Line</h2>
+				<h2 class="main-heading">Contact Me!</h2>
 			</div>
 
 			<form class="contact-form" on:submit|preventDefault={handleSubmit}>
 				<div class="field">
-					<label for="name">My name is...</label>
+					<label for="name">Your Name</label>
 					<input type="text" id="name" class="input-field" bind:value={name} required />
 				</div>
 
 				<div class="field">
-					<label for="email">You can reach me at...</label>
+					<label for="email">Your Email</label>
 					<input type="email" id="email" class="input-field" bind:value={email} required />
 				</div>
 
 				<div class="field">
-					<label for="message">I wanted to say that...</label>
+					<label for="message">Your Message</label>
 					<textarea id="message" class="input-field" rows="5" bind:value={message} required />
 				</div>
 
